@@ -1,0 +1,6 @@
+.vs/
+bin/
+obj/
+*.ymme
+*.user
+*.suo
